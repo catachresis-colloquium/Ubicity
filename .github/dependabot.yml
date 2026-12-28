@@ -8,7 +8,7 @@ multi-ecosystem-groups:
     open-pull-requests-limit: 3
 updates:
   - package-ecosystem: "cargo"
-    directory: "/"
+    directory: "/wasm"
     schedule:
       interval: "weekly"
     # `open-pull-requests-limit: 0` suppresses routine version-update PRs
@@ -37,11 +37,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-  - package-ecosystem: "npm"
-    directory: "/"
-    multi-ecosystem-group: "js-locks"
-    patterns: ["*"]
-
   # Bun (bun.lock): in the js-locks group with npm, so one PR moves package.json and bun.lock together
   - package-ecosystem: "bun"
     directory: "/"
