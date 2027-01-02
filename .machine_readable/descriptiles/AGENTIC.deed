@@ -1,0 +1,59 @@
+;; SPDX-License-Identifier: MPL-2.0
+;; SPDX-FileCopyrightText: 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+;;
+;; AGENTIC.deed — AI agent constraints and capabilities.
+;; Defines what AI agents can and cannot do in this repository.
+;;
+;; Migrated from .machine_readable/6a2/AGENTIC.a2ml (A2ML retired, SD007),
+;; source version "0.1.0", source last-updated "2026-03-16". Only source
+;; fields are carried as permissions; no permissions are added. The
+;; identity, operation and expression clauses below record evidenced
+;; facts from README.adoc, .machine_readable/CLADE.a2ml,
+;; .machine_readable/agent_instructions/methodology.a2ml and the
+;; chora-registry index, so an agent meets what this repo really is,
+;; not only a pointer. Where those sources disagree, the disagreement
+;; is recorded, not resolved by assertion.
+;;
+;; Source [agent-constraints], carried verbatim (they were comments, not
+;; fields, in the A2ML source):
+;; What AI agents must NOT do:
+;; - Never use banned language patterns (believe_me, unsafeCoerce, etc.)
+;; - Never commit secrets or credentials
+;; - Never use banned languages (TypeScript, Python, Go, etc.)
+;; - Never place state files in repository root (must be in .machine_readable/)
+;; - Never use AGPL license (use PMPL-1.0-or-later)
+(descriptile-deed :schema-version "1.0.0" :canonical-name "ubicity"
+  :affirmed "2027-01-02" :affirmed-by agent
+  (permissions :source #t :tests #t :docs #t :config #t :create-files #t)
+  (identity :really-is "UbiCity Learning Capture System"
+    :purpose "Making the city itself a learning environment, one captured experience at a time."
+    :does "practical tools to capture, map, and analyze learning experiences that happen outside traditional institutional boundaries"
+    :unique-strength "Ubiquitous city learning capture — dissolving formal/informal learning boundaries by capturing, mapping, and analyzing urban learning experiences that happen outside traditional institutional boundaries; JSON Schema + capture CLI + mapper analysis + Voyant export"
+    :deepen-not-broaden #t
+    :lineage standalone :phase active)
+  (clade :primary ix :prefixed-name "ix-ubicity"
+    :registry "hyperpolymath/chora-registry"
+    :registry-name "ubicity"
+    :registry-uuid #uuid"07dd05fc-f2d3-8600-b7eb-ae7fb66ab172"
+    :registry-github "hyperpolymath/ubicity"
+    :clade-file ".machine_readable/CLADE.a2ml"
+    :clade-file-uuid #uuid"500896b6-edc4-5449-823c-810603b786fe"
+    :forge-github "catachresis-colloquium/Ubicity"
+    :chora-deed-present #f
+    :identity-discrepancy "chora-registry and CLADE.a2ml disagree on uuid and github path, and neither matches this forge path; no :of-chora is asserted until chora-registry, which is authoritative, confirms the placement")
+  (operation :methodology hybrid :ring-ceiling 2 :wave-cap 2
+    :spike-required #t
+    :methodology-source ".machine_readable/agent_instructions/methodology.a2ml"
+    :agent-instructions ".machine_readable/agent_instructions/"
+    :manifest "0-AI-MANIFEST.a2ml")
+  (expression
+    :surfaces ("JSON Schema for learning experiences" "capture CLI"
+               "mapper analysis" "Voyant export" "wasm" "Zig FFI"
+               "Idris2 tests")
+    :agent-surfaces (".claude/CLAUDE.md" "0-AI-MANIFEST.a2ml"
+                     ".machine_readable/agent_instructions/"
+                     ".machine_readable/descriptiles/AGENTIC.deed"
+                     "www/.well-known/ai.txt"))
+  (ecosystem :position-type "component" :ecosystem "hyperpolymath"
+    :not ("BoJ cartridges/cross-cutting/agentic/agent-mcp (OODA, Protocol.idr): a distinct cartridge form, not this generic AGENTIC descriptile, and absent from this repo"
+          "cartridges/cross-cutting/nesy/nesy-mcp: distinct from the NEUROSYM descriptile, absent from this repo; .machine_readable/6a2/NEUROSYM.a2ml is untouched by this migration")))
