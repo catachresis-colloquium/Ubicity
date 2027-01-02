@@ -1,0 +1,22 @@
+;; SPDX-License-Identifier: MPL-2.0
+;; SPDX-FileCopyrightText: 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+;;
+;; AGENTIC.deed — AI agent constraints and capabilities.
+;; Defines what AI agents can and cannot do in this repository.
+;;
+;; Migrated from .machine_readable/6a2/AGENTIC.a2ml (A2ML retired, SD007),
+;; source version "0.1.0", source last-updated "2026-03-16". Only source
+;; fields are carried; no permissions are added. This repository has no
+;; chora deed yet, so no :of-chora identity is claimed here.
+;;
+;; Source [agent-constraints], carried verbatim (they were comments, not
+;; fields, in the A2ML source):
+;; What AI agents must NOT do:
+;; - Never use banned language patterns (believe_me, unsafeCoerce, etc.)
+;; - Never commit secrets or credentials
+;; - Never use banned languages (TypeScript, Python, Go, etc.)
+;; - Never place state files in repository root (must be in .machine_readable/)
+;; - Never use AGPL license (use PMPL-1.0-or-later)
+(descriptile-deed :schema-version "1.0.0" :canonical-name "ubicity"
+  :affirmed "2027-01-02" :affirmed-by agent
+  (permissions :source #t :tests #t :docs #t :config #t :create-files #t))
