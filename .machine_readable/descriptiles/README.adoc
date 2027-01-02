@@ -1,0 +1,27 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+// SPDX-FileCopyrightText: 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+= Ubicity descriptiles
+
+These descriptive deeds record what is, not normative contractile
+set-points. This directory currently holds `AGENTIC.deed`, migrated
+from `.machine_readable/6a2/AGENTIC.a2ml` (A2ML retired, SD007). The
+other 6a2 files (`STATE`, `META`, `ECOSYSTEM`, `NEUROSYM`, `PLAYBOOK`)
+have not been migrated yet and remain where they are.
+
+`AGENTIC.deed` is the generic agent descriptile: the permissions an
+agent has here, what Ubicity really is (the UbiCity Learning Capture
+System), how agents operate here (the methodology in
+`.machine_readable/agent_instructions/`), and the surfaces through
+which the project expresses itself (capture CLI, mapper, JSON Schema,
+Voyant export, wasm, Zig FFI, Idris2 tests, and the agent-facing
+files). It is not a BoJ cartridge: `cartridges/cross-cutting/agentic/agent-mcp`
+(OODA, `Protocol.idr`) is a distinct form and is absent from this
+repo, as is `cartridges/cross-cutting/nesy/nesy-mcp`, which is
+distinct from the NEUROSYM descriptile.
+
+Identity caution: there is no `<repo>_chora.deed` in this repository
+yet. The chora-registry index entry for `ubicity` and
+`.machine_readable/CLADE.a2ml` disagree on uuid and GitHub path, and
+neither matches `catachresis-colloquium/Ubicity`. `AGENTIC.deed`
+records that discrepancy and asserts no `:of-chora` until
+chora-registry, which is authoritative, confirms the placement.
